@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Story • Home</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="topbar">
+      <a class="brand" href="index.html">Story</a>
+
+      <div class="search">
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Search by name..."
+        />
+        <button class="iconBtn" id="searchBtn" aria-label="search">🔍</button>
+      </div>
+
+      <div class="topActions">
+        <a class="iconBtn" href="cart.html" title="Cart">
+          🛒 <span class="badge" id="cartBadge">0</span>
+        </a>
+        <button class="iconBtn" id="authBtn" title="Account">👤</button>
+        <span class="userName" id="userName"></span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="content" id="app">
+        <div style="text-align:center; padding:50px; color:var(--muted);">
+          Loading...
+        </div>
+      </section>
+      <aside class="sidebar" id="sidebar"></aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
